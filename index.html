@@ -132,6 +132,9 @@ function postLead(isFound){
   var l=getLead()||{};
   var body={name:l.name||'',phone:l.phone||'',email:'',course:'free-'+KW,package:l.role||'',price:'',source:'leadhub',status:isFound?'New':'Pending-magnet'};
   try{fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),keepalive:true}).catch(function(){})}catch(e){}
+  try{fetch('https://iccawivbxhmroppbmztk.supabase.co/rest/v1/leadhub_leads',{method:'POST',keepalive:true,
+    headers:{'Content-Type':'application/json','apikey':'sb_publishable_RbC-_IH4idIp0oJS4NCEaA_WikZkVGO','Prefer':'return=minimal'},
+    body:JSON.stringify({name:String(body.name).slice(0,120),phone:body.phone,role:body.package,keyword:KW,found:!!isFound,page:location.href.slice(0,300),ua:navigator.userAgent.slice(0,300)})}).catch(function(){})}catch(e){}
 }
 
 function renderUpsell(role){
