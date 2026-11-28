@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>مكتبة GP MAX المجانية</title>
+<meta name="description" content="اكتب الكلمة اللي شفتها في البوست وخد الملف فوراً — مكتبة GP MAX المجانية">
+<meta property="og:title" content="مكتبة GP MAX المجانية">
+<meta property="og:description" content="اكتب الكلمة اللي شفتها في البوست وخد الملف فوراً">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2039116203345996');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2039116203345996&ev=PageView&noscript=1" alt=""></noscript>
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"script","clarity","xjacxh5mm8");</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--black:#0B0B0B;--red:#E8352E;--yellow:#FFD23F;--white:#fff;--gray:#6b6b6b;--line:#e3e3e3}
+html{-webkit-text-size-adjust:100%}
+body{font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;background:var(--white);color:var(--black);line-height:1.7}
+.wrap{max-width:560px;margin:0 auto;padding:28px 16px 40px}
+.badge{display:inline-block;background:var(--yellow);font-family:Alexandria,sans-serif;font-weight:700;font-size:.78rem;padding:3px 14px;border-radius:99px;margin-bottom:12px}
+h1{font-family:Alexandria,sans-serif;font-weight:800;font-size:1.5rem;line-height:1.45}
+.sub{color:var(--gray);font-size:.95rem;margin:6px 0 22px}
+.search{display:flex;gap:8px}
+.search input{flex:1;min-width:0;min-height:48px;border:2px solid var(--black);border-radius:12px;padding:0 14px;font-size:16px;font-family:'IBM Plex Sans Arabic',sans-serif;font-weight:700;direction:ltr;text-align:center;letter-spacing:2px;text-transform:uppercase;background:var(--white);color:var(--black)}
+.search input:focus{outline:none;border-color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;border:2px solid var(--black);font-family:Alexandria,sans-serif;font-weight:700;font-size:1rem;cursor:pointer;text-decoration:none;color:var(--black);background:var(--white);text-align:center;transition:transform .08s}
+.btn:active{transform:scale(.97)}
+.btn-red{background:var(--red);border-color:var(--red);color:var(--white)}
+.btn-black{background:var(--black);border-color:var(--black);color:var(--white)}
+.btn-yellow{background:var(--yellow);border-color:var(--yellow);color:var(--black)}
+.card{border:2px solid var(--black);border-radius:16px;padding:20px;margin:16px 0}
+.card-title{font-family:Alexandria,sans-serif;font-weight:700;font-size:1.02rem;line-height:1.6;margin-bottom:12px}
+.card .btn{width:100%;margin-top:10px}
+.pending{background:var(--yellow);border-radius:16px;padding:26px 20px;font-weight:500;margin:16px 0;text-align:center;font-size:1rem}
+.lead{border:2px solid var(--black);border-radius:16px;padding:22px 20px;margin:24px 0}
+.lead h2{font-family:Alexandria,sans-serif;font-weight:800;font-size:1.12rem;margin-bottom:4px}
+.lead .hint{color:var(--gray);font-size:.85rem;margin-bottom:16px}
+.field{margin-bottom:14px}
+.field>label{display:block;font-weight:700;font-size:.9rem;margin-bottom:6px}
+.field input[type=text]{width:100%;min-height:48px;border:2px solid var(--line);border-radius:12px;padding:0 14px;font-size:16px;font-family:inherit;background:var(--white);color:var(--black)}
+.field input[type=text]:focus{outline:none;border-color:var(--black)}
+.err{color:var(--red);font-size:.8rem;margin-top:4px;display:none}
+.field.bad input[type=text]{border-color:var(--red)}
+.field.bad .err{display:block}
+.radios{display:grid;gap:8px}
+.radios label{display:flex;align-items:center;gap:10px;min-height:48px;border:2px solid var(--line);border-radius:12px;padding:0 14px;font-size:.95rem;cursor:pointer}
+.radios input{accent-color:var(--red);width:20px;height:20px;flex:0 0 auto}
+.radios label:has(input:checked){border-color:var(--red);background:#fff5f4}
+.rrole.bad .radios label{border-color:var(--red)}
+.lead .btn{width:100%;margin-top:8px}
+.upsell{background:var(--black);color:var(--white);border-radius:16px;padding:20px;margin:16px 0;text-align:center}
+.upsell p{font-weight:500;margin-bottom:14px}
+.upsell .btn{width:100%}
+footer{margin-top:36px;text-align:center;color:var(--gray);font-size:.8rem}
+[hidden]{display:none!important}
+@media(min-width:700px){body{background:#f6f6f4}.wrap{background:var(--white);min-height:100vh;padding:36px 28px 48px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="badge">مجاناً بالكامل</span>
+  <h1>مكتبة GP MAX المجانية</h1>
+  <p class="sub">اكتب الكلمة اللي شفتها في البوست وخد الملف فوراً</p>
+
+  <div class="search">
+    <input id="kw" type="text" dir="ltr" placeholder="STACK" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="الكلمة المفتاحية">
+    <button id="go" type="button" class="btn btn-red">افتح</button>
+  </div>
+
+  <section id="lead" class="lead" hidden>
+    <h2>آخر خطوة قبل الملف</h2>
+    <p class="hint">سجّل مرة واحدة بس — الملفات الجاية هتفتح على طول</p>
+    <form id="leadForm" novalidate>
+      <div class="field" id="fName">
+        <label for="name">اسمك</label>
+        <input id="name" name="name" type="text" autocomplete="name">
+        <p class="err">اكتب اسمك الأول</p>
+      </div>
+      <div class="field" id="fPhone">
+        <label for="phone">رقم الواتساب</label>
+        <input id="phone" name="phone" type="text" dir="ltr" inputmode="tel" autocomplete="tel" placeholder="+20 / +966 / +971 ...">
+        <p class="err">رقم مش صح — من 8 لـ 15 رقم</p>
+      </div>
+      <div class="field rrole" id="fRole">
+        <label>إنت مين؟</label>
+        <div class="radios" role="radiogroup" aria-label="إنت مين؟">
+          <label><input type="radio" name="role" value="صاحب بيزنس">صاحب بيزنس</label>
+          <label><input type="radio" name="role" value="ماركتر / ميديا باير">ماركتر / ميديا باير</label>
+          <label><input type="radio" name="role" value="فريلانسر">فريلانسر</label>
+          <label><input type="radio" name="role" value="لسه بتعلم">لسه بتعلم</label>
+        </div>
+        <p class="err">اختار دورك</p>
+      </div>
+      <button type="submit" class="btn btn-red">ورّيني الملف</button>
+    </form>
+  </section>
+
+  <section id="result" hidden></section>
+  <section id="upsell" hidden></section>
+
+  <footer><bdi>Ahmed Shawky · GP MAX</bdi></footer>
+</div>
+<script>
+(function(){
+'use strict';
+var API='https://gpmax-academy.vercel.app/api/leads';
+var MAGNETS={},KW='',waNum='201003288068';
+function $(s){return document.querySelector(s)}
+var inp=$('#kw'),go=$('#go'),leadSec=$('#lead'),leadForm=$('#leadForm'),
+    nameI=$('#name'),phoneI=$('#phone'),result=$('#result'),upsell=$('#upsell');
+
+function norm(v){return String(v||'').toUpperCase().replace(/[^A-Z]/g,'')}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+async function sha(s){var b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return new Uint8Array(b)}
+function hex(u){return Array.from(u).map(function(x){return x.toString(16).padStart(2,'0')}).join('')}
+async function findAssets(kw){
+  var v=MAGNETS[hex(await sha('gpmax:'+kw))];if(!v)return null;
+  var raw=Uint8Array.from(atob(v),function(c){return c.charCodeAt(0)}),ks=new Uint8Array(0),i=0;
+  while(ks.length<raw.length){var d=await sha('gpmax-k:'+kw+':'+i);var t=new Uint8Array(ks.length+d.length);t.set(ks);t.set(d,ks.length);ks=t;i++}
+  var out=new Uint8Array(raw.length);for(var j=0;j<raw.length;j++)out[j]=raw[j]^ks[j];
+  try{return JSON.parse(new TextDecoder().decode(out))}catch(e){return null}
+}
+function getLead(){try{return JSON.parse(localStorage.getItem('gpmax_lead')||'null')}catch(e){return null}}
+function setBad(wrapId,bad){var w=document.getElementById(wrapId);if(w)w.classList[bad?'add':'remove']('bad')}
+
+function postLead(isFound){
+  var l=getLead()||{};
+  var body={name:l.name||'',phone:l.phone||'',email:'',course:'free-'+KW,package:l.role||'',price:'',source:'leadhub',status:isFound?'New':'Pending-magnet'};
+  try{fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),keepalive:true}).catch(function(){})}catch(e){}
+}
+
+function renderUpsell(role){
+  var t=encodeURIComponent('أهلاً، جيت من مكتبة GP MAX (كلمة '+KW+') وعايز Audit');
+  if(role==='صاحب بيزنس'){
+    upsell.innerHTML='<div class="upsell"><p>عايز نشوف حسابك/متجرك ونقولك الفلوس بتضيع فين؟</p><a class="btn btn-yellow" target="_blank" rel="noopener" href="https://wa.me/'+waNum+'?text='+t+'">اطلب Audit مجاني على واتساب</a></div>';
+  }else{
+    upsell.innerHTML='<div class="upsell"><p>عايز تتعلّم ده خطوة بخطوة؟</p><a class="btn btn-black" href="https://gpmax-courses.vercel.app/mb-pro/">شوف دبلومة الميديا باينج</a></div>';
+  }
+}
+
+function reveal(isFound,role){
+  leadSec.hidden=true;
+  result.hidden=false;upsell.hidden=false;
+  if(isFound&&isFound.length){
+    var h='';
+    for(var i=0;i<isFound.length;i++){var it=isFound[i];
+      var t=String(it.title).replace(/\s*[—-]?\s*\(?(GP MAX|Ahmed Shawky)\)?\s*$/,'').replace(/^[A-Z]+\s*[—-]\s*/,'');
+      h+='<div class="card"><div class="card-title" dir="auto">'+esc(t)+'</div>'
+        +'<a class="btn btn-black" target="_blank" rel="noopener" href="'+esc(it.url)+'">افتح الملف ↗</a>'
+        +'<button type="button" class="btn copy" data-url="'+esc(it.url)+'">انسخ اللينك</button></div>';
+    }
+    result.innerHTML=h;
+  }else{
+    result.innerHTML='<div class="pending">الملف ده بيتجهّز دلوقتي — هيوصلك على واتساب خلال 24 ساعة 🙌</div>';
+  }
+  renderUpsell(role);
+  try{result.scrollIntoView({behavior:'smooth',block:'start'})}catch(e){}
+}
+
+function lookup(){
+  KW=norm(inp.value);
+  if(inp.value!==KW)inp.value=KW;
+  if(!KW){inp.focus();return}
+  if(window.clarity){try{clarity('event','magnet_'+KW)}catch(e){}}
+  var l=getLead();
+  if(l&&l.name){findAssets(KW).then(function(f){postLead(f);reveal(f,l.role)})}
+  else{leadSec.hidden=false;try{leadSec.scrollIntoView({behavior:'smooth',block:'start'})}catch(e){}nameI.focus()}
+}
+
+leadForm.addEventListener('submit',function(e){
+  e.preventDefault();
+  var name=nameI.value.trim();
+  var phone=phoneI.value.replace(/[\s\-().]/g,'');
+  var okP=/^\+?\d{8,15}$/.test(phone);
+  var r=leadForm.querySelector('input[name="role"]:checked');
+  setBad('fName',!name);
+  setBad('fPhone',!okP);
+  setBad('fRole',!r);
+  if(!name||!okP||!r)return;
+  try{localStorage.setItem('gpmax_lead',JSON.stringify({name:name,phone:phone,role:r.value}))}catch(e){}
+  if(window.fbq){try{fbq('track','Lead',{content_name:KW})}catch(e){}}
+  var role=r.value;
+  findAssets(KW).then(function(f){postLead(f);reveal(f,role)});
+});
+
+result.addEventListener('click',function(e){
+  var b=e.target.closest?e.target.closest('.copy'):null;
+  if(!b)return;
+  var u=b.getAttribute('data-url'),old=b.textContent;
+  function done(){b.textContent='تم النسخ ✓';setTimeout(function(){b.textContent=old},1600)}
+  function fb(){var t=document.createElement('textarea');t.value=u;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{document.execCommand('copy')}catch(err){}document.body.removeChild(t)}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).then(done,function(){fb();done()})}else{fb();done()}
+});
+
+inp.addEventListener('input',function(){var v=norm(inp.value);if(v!==inp.value)inp.value=v});
+go.addEventListener('click',lookup);
+inp.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();lookup()}});
+
+(function boot(){
+  var n=0;
+  function ready(){if(++n===2){
+    var k=norm(new URLSearchParams(location.search).get('k'));
+    if(k){inp.value=k;lookup()}
+  }}
+  fetch('magnets.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){MAGNETS=j||{};ready()}).catch(function(){MAGNETS={};ready()});
+  fetch('https://gpmax-academy.vercel.app/api/landing/mb-pro').then(function(r){return r.json()}).then(function(d){
+    try{var m=JSON.stringify(d).match(/01\d{9}/);if(m)waNum='20'+m[0]}catch(e){}
+    ready();
+  }).catch(function(){ready()});
+})();
+})();
+</script>
+</body>
+</html>
