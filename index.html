@@ -119,11 +119,24 @@ function $(s){return document.querySelector(s)}
 var inp=$('#kw'),go=$('#go'),leadSec=$('#lead'),leadForm=$('#leadForm'),
     nameI=$('#name'),phoneI=$('#phone'),result=$('#result'),upsell=$('#upsell');
 
-function norm(v){return String(v||'').toUpperCase().replace(/[^A-Z]/g,'')}
+var AR_KB={'ض':'Q','ص':'W','ث':'E','ق':'R','ف':'T','غ':'Y','ع':'U','ه':'I','خ':'O','ح':'P','ش':'A','س':'S','ي':'D','ب':'F','ل':'G','ا':'H','أ':'H','إ':'H','آ':'H','ت':'J','ن':'K','م':'L','ئ':'Z','ء':'X','ؤ':'C','ر':'V','ى':'N','ة':'M','ز':'.','و':',','د':']','ج':'[','ك':';','ط':"'",'ظ':'/','ذ':'`'};
+function norm(v){var s=String(v||'').replace(/لا|لأ|لإ|لآ/g,'B');s=s.replace(/./g,function(c){return AR_KB[c]||c});return s.toUpperCase().replace(/[^A-Z]/g,'')}
+function variants(w){var A='ABCDEFGHIJKLMNOPQRSTUVWXYZ',o={},i,j;
+  for(i=0;i<w.length;i++){o[w.slice(0,i)+w.slice(i+1)]=1;
+    if(i<w.length-1)o[w.slice(0,i)+w[i+1]+w[i]+w.slice(i+2)]=1;
+    for(j=0;j<26;j++)o[w.slice(0,i)+A[j]+w.slice(i+1)]=1}
+  for(i=0;i<=w.length;i++)for(j=0;j<26;j++)o[w.slice(0,i)+A[j]+w.slice(i)]=1;
+  delete o[w];return Object.keys(o).filter(function(x){return x.length>=3})}
+async function resolveKw(kw){
+  if(MAGNETS[hex(await sha('gpmax:'+kw))])return kw;
+  if(kw.length<4)return null;
+  var v=variants(kw);for(var k=0;k<v.length;k++){if(MAGNETS[hex(await sha('gpmax:'+v[k]))])return v[k]}
+  return null}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 async function sha(s){var b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return new Uint8Array(b)}
 function hex(u){return Array.from(u).map(function(x){return x.toString(16).padStart(2,'0')}).join('')}
 async function findAssets(kw){
+  kw=await resolveKw(kw);if(!kw)return null;
   var v=MAGNETS[hex(await sha('gpmax:'+kw))];if(!v)return null;
   var raw=Uint8Array.from(atob(v),function(c){return c.charCodeAt(0)}),ks=new Uint8Array(0),i=0;
   while(ks.length<raw.length){var d=await sha('gpmax-k:'+kw+':'+i);var t=new Uint8Array(ks.length+d.length);t.set(ks);t.set(d,ks.length);ks=t;i++}
